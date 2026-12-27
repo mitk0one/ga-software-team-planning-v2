@@ -1,0 +1,14 @@
+Fixed on Sun Dec 27 11:55:27 UTC 2026 before any run on the final data sets 1-30.
+Main measure: advantage of the GA (mean of 5 runs) over the best of the 7 rules, separately for each data set, %.
+H7 is supported if (a) the advantage grows over levels 0-3 (Page trend test, p < 0.05) and
+(b) at level 3 the GA is better than the best rule (Wilcoxon signed-rank test, Holm, p < 0.05).
+sha256:
+cd331e77543161555dd2c121c4f0b4d99d013dbe113f48d4fd611c76f4808839  planning/__init__.py
+6ba3a5fc50486aaf28998ee1e239d082b299c7a566f7efdc093cb6d93e87095e  planning/rules.py
+73ee5d8ac2bf9101cb9607356311387ae58e2a1e45b523694a01bdfdceca9d3f  planning/scoring.py
+ea35585f4cc7c39c00cb1dbd0bf09b8795e19f8d660bfcca833d761d02469cec  planning/search.py
+c7ff81f5cbeb6bc2a94195a3b82ba01153dab6df419c07629dad96a1a13fe2b1  planning/settings.py
+9a609292f9d24c11ec6fe9d0907ab8e8b6d12eb01ae62db59162492f636bfb3a  planning/stories.py
+73bc715471b011d917fc7d9cd041281f1a6f1eca6f9d0f3de696218c103d27ba  run_experiments.py
+4df2e09877425fc91c77ee1039e8fe5f7aa5ed5234918047c79f72c805af9ad7  analyse_results.py
+bbff6bfc509ad7c8bededcb8365b74bb0c647d2fc120759625bdc5b8f3d04d1d  data/stories.csv
